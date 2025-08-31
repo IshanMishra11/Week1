@@ -1,0 +1,1 @@
+Use the internationally maintained EM-DAT dataset of disasters, augmented with geolocation via the Geo-Disasters project, plus environmental variables (e.g., rainfall, soil moisture), to build a flood severity classification model. This model aims to predict severity levels ahead of time, providing timely alerts for vulnerable regions.
